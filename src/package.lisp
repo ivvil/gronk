@@ -1,4 +1,4 @@
 ;;;; package.lisp
 
 (defpackage #:dev.shft.gronk
-  (:use #:cl))
+  (:use #:cl #:gtk4))
