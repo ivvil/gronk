@@ -31,4 +31,7 @@
    #:ensure-table-for-data-table
    #:import-data-table
    #:get-data-table
-   #:select-columns))
+   #:select-columns
+
+   #:database
+   #:tables))
